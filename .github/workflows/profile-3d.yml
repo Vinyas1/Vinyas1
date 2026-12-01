@@ -25,36 +25,17 @@ jobs:
               "githubUserName": "Vinyas1",
               "type": "isometric",
               "backgroundColor": "#0d1117",
-              "strongColor": "#39d353",  
-              "mediumColor": "#26a641",
-              "lightColor": "#006d32",
-              "emptyColor": "#0d1117",
+              "strongColor": "#39d353",
+              "mediumColor": "#238636",  
+              "lightColor": "#196c2e",
+              "emptyColor": "#161b22",
               "dotColor": "#39d353",
-              "skyColor": "#0d1117",  
+              "skyColor": "#0d1117", 
+              "textColor": "#c9d1d9",
+              "floorTilesColor": "#0d1117", 
               "isAnimated": true,
               "outputDir": "profile-3d-contrib"
             }
-
-      - name: Patch dark theme on SVG
-        run: |
-          python3 << 'EOF'
-          import glob, re
-
-          for path in glob.glob("profile-3d-contrib/*.svg"):
-              with open(path, "r") as f:
-                  svg = f.read()
-              
-              # Floor tiles - slightly lighter than background
-              svg = svg.replace('fill="#0d1117"', 'fill="#161b22"')
-
-              # text colors - match background contrast
-              svg = svg.replace('"#444444"', '"#c9d1d9"')
-              svg = svg.replace('"#444"',    '"#c9d1d9"')
-
-              with open(path, "w") as f:
-                  f.write(svg)
-              print(f"Patched: {path}")
-          EOF
 
       - name: Commit and push
         run: |
