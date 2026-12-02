@@ -2,7 +2,7 @@
 
 
 
-<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExdDl1eXV1dWl3ZXFhamIxOTRpd21zazV3ZDlhanFhZGRvbG5qZXNiNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Tf1TFBmVjxLT7GeiBv/giphy.gif" width="83%" height="400" alt="Setup animation" />
+<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExdDl1eXV1dWl3ZXFhamIxOTRpd21zazV3ZDlhanFhZGRvbG5qZXNiNyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Tf1TFBmVjxLT7GeiBv/giphy.gif" width="83%" height="465" alt="Setup animation" />
 
 <br />
 
