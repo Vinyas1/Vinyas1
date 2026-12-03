@@ -1,0 +1,16 @@
+<svg width="260" height="170" viewBox="0 0 260 170" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="rounded">
+      <rect x="0" y="0" width="260" height="170" rx="24" ry="24" />
+    </clipPath>
+    <radialGradient id="edgeFade" cx="50%" cy="50%" r="52%">
+      <stop offset="55%" stop-color="#0d1117" stop-opacity="0" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="1" />
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#rounded)">
+    
+    <rect x="0" y="0" width="260" height="170" fill="url(#edgeFade)" />
+  </g>
+</svg>
