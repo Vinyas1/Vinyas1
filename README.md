@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZGE4MTlsbms5dHZ2dTg4anUycWw4dms1bjdwbTAzazdmeXBsc2R4MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/siJKNANtUdoCQ7br6r/giphy.gif" width="600" height="400" alt="Setup animation" />
+<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExb29hNTNwMTl0bG55bTJ0Nzdma3hlYWVnYzd2ZG5rdGc2c21oa3d0MiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HN1qEVomWgryi3jpeJ/giphy.gif" width="600" height="400" alt="Setup animation" />
 
 <br />
 
