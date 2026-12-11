@@ -2,7 +2,7 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e4429,100:39d353&height=200&section=header&text=Vinyas%20K&fontSize=70&fontColor=ffffff&fontAlignY=42&animation=fadeIn&descAlignY=60)
 
-<img src="./setup.svg" width="260" alt="Setup animation" />
+<img src="https://giphy.com/gifs/5YwaY8Ai0rq9gImaLT" width="275" alt="Setup animation" />
 
 <br />
 
